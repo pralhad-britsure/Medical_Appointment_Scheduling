@@ -1,0 +1,20 @@
+{
+  "working_hours": {
+    "monday": {"start": "08:00", "end": "18:00"},
+    "tuesday": {"start": "08:00", "end": "18:00"},
+    "wednesday": {"start": "08:00", "end": "18:00"},
+    "thursday": {"start": "08:00", "end": "18:00"},
+    "friday": {"start": "08:00", "end": "17:00"},
+    "saturday": {"start": "09:00", "end": "13:00"},
+    "sunday": null
+  },
+  "break_times": {
+    "lunch": {"start": "12:00", "end": "13:00"}
+  },
+  "blocked_dates": [
+    "2024-12-25",
+    "2024-01-01",
+    "2024-07-04",
+    "2024-11-28"
+  ]
+}

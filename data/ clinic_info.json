@@ -1,0 +1,131 @@
+{
+  "clinic_details": {
+    "name": "HealthCare Plus Clinic",
+    "address": "123 Medical Center Drive, Suite 100, New York, NY 10001",
+    "phone": "+1-555-123-4567",
+    "email": "info@healthcareplus.com",
+    "hours": {
+      "monday": "8:00 AM - 6:00 PM",
+      "tuesday": "8:00 AM - 6:00 PM",
+      "wednesday": "8:00 AM - 6:00 PM",
+      "thursday": "8:00 AM - 6:00 PM",
+      "friday": "8:00 AM - 5:00 PM",
+      "saturday": "9:00 AM - 1:00 PM",
+      "sunday": "Closed"
+    },
+    "parking": "Free parking available in the adjacent lot. Enter from Medical Center Drive. Handicap accessible spaces near main entrance.",
+    "directions": "Located in the Medical District, 2 blocks from Central Station. Take bus routes 15, 22, or 45. From highway, take Exit 12B."
+  },
+  "insurance_billing": {
+    "accepted_insurance": [
+      "Blue Cross Blue Shield",
+      "Aetna",
+      "Cigna",
+      "UnitedHealthcare",
+      "Medicare",
+      "Medicaid",
+      "Humana",
+      "Kaiser Permanente"
+    ],
+    "payment_methods": [
+      "Cash",
+      "Credit/Debit Cards (Visa, MasterCard, American Express, Discover)",
+      "HSA/FSA Cards",
+      "Payment Plans Available"
+    ],
+    "billing_policies": [
+      "Co-pays are due at time of service",
+      "We bill your insurance directly",
+      "Outstanding balances must be paid within 30 days",
+      "Payment plans available for balances over $500"
+    ]
+  },
+  "visit_preparation": {
+    "first_visit_documents": [
+      "Government-issued photo ID (Driver's License, Passport)",
+      "Insurance card (front and back)",
+      "List of current medications",
+      "Medical history form (available online or at office)",
+      "Referral letter if required by insurance"
+    ],
+    "what_to_bring": [
+      "Insurance card",
+      "Photo ID",
+      "List of current medications and dosages",
+      "List of known allergies",
+      "Any relevant medical records or test results",
+      "Co-payment or payment method"
+    ],
+    "first_visit_procedures": [
+      "Arrive 15 minutes early to complete paperwork",
+      "Check in at reception desk",
+      "Complete or verify your medical history",
+      "Vital signs will be taken by nursing staff",
+      "Doctor will review your medical history and conduct examination"
+    ]
+  },
+  "policies": {
+    "cancellation_policy": [
+      "Appointments must be cancelled at least 24 hours in advance",
+      "Late cancellations (less than 24 hours) may incur a $50 fee",
+      "No-shows will be charged $75",
+      "To cancel, call (555) 123-4567 or use the patient portal"
+    ],
+    "late_arrival_policy": [
+      "Please arrive 10 minutes before your scheduled time",
+      "Arrivals more than 15 minutes late may need to be rescheduled",
+      "If running late, please call to notify us"
+    ],
+    "covid19_protocols": [
+      "Masks optional but recommended in waiting areas",
+      "Hand sanitizer available throughout facility",
+      "We maintain enhanced cleaning protocols",
+      "Telehealth appointments available upon request",
+      "If you have COVID-19 symptoms, please call before arriving"
+    ]
+  },
+  "appointment_types": {
+    "general_consultation": {
+      "duration": 30,
+      "description": "Standard medical consultation for non-urgent concerns, annual checkups, follow-ups on existing conditions",
+      "preparation": "Bring list of current medications and symptoms"
+    },
+    "followup": {
+      "duration": 15,
+      "description": "Quick follow-up visit to review test results, check progress, or adjust treatment",
+      "preparation": "Bring any test results or medication bottles"
+    },
+    "physical_exam": {
+      "duration": 45,
+      "description": "Comprehensive physical examination including vital signs, system review, and health screening",
+      "preparation": "Fasting may be required if lab work ordered. Wear comfortable clothing."
+    },
+    "specialist_consultation": {
+      "duration": 60,
+      "description": "Extended consultation with specialist for complex conditions requiring detailed evaluation",
+      "preparation": "Bring all relevant medical records, imaging results, and referral letters"
+    }
+  },
+  "faqs": [
+    {
+      "question": "What are your hours of operation?",
+      "answer": "We are open Monday through Thursday 8:00 AM to 6:00 PM, Friday 8:00 AM to 5:00 PM, and Saturday 9:00 AM to 1:00 PM. We are closed on Sundays and major holidays."
+    },
+    {
+      "question": "Do you accept walk-ins?",
+      "answer": "We accept walk-ins for urgent matters Monday-Friday from 8:00-10:00 AM, but appointments are strongly recommended to minimize wait times."
+    },
+    {
+      "question": "How do I get my prescriptions refilled?",
+      "answer": "Call our office at (555) 123-4567 or use the patient portal. Please allow 48 hours for refill requests."
+    },
+    {
+      "question": "Do you offer telehealth appointments?",
+      "answer": "Yes, we offer telehealth appointments for certain types of visits. Ask when scheduling if your appointment qualifies."
+    },
+    {
+      "question": "Is parking available?",
+      "answer": "Yes, we have free parking in the adjacent lot accessible from Medical Center Drive. Handicap accessible spaces are available near the main entrance."
+    }
+  ]
+}

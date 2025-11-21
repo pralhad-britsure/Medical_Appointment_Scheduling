@@ -1,0 +1,79 @@
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment
+
+.venv/
+venv/
+
+
+# Distribution / packaging
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Pytest / Coverage
+.coverage
+coverage.xml
+htmlcov/
+.cache/
+
+# Django / Flask
+*.log
+local_settings.py
+db.sqlite3
+instance/
+*.pot
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# MyPy / Pyright
+.mypy_cache/
+.pytype/
+.pyright/
+
+# PyCharm / JetBrains
+.idea/
+*.iml
+*.iws
+
+# VSCode (optional)
+.vscode/
+
+# Unit test / nose
+.noseids
+*.cover
+*.pyc
+
+# Temporary files
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Redis / Celery (optional)
+celerybeat-schedule
+celerybeat.pid
+
